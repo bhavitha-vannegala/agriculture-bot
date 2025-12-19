@@ -1,0 +1,7 @@
+{
+  "name": "Copy of AgroPulse AI",
+  "description": "A comprehensive real-time chatbot for farmers providing live market prices, localized weather alerts, and expert agricultural advice using Gemini search grounding.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
